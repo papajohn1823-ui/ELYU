@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Union | Surf Capital of the Northern Philippines</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Poppins:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/LAUNION.css">
+</head>
+
+<body>
+
+    <!-- HAMBURGER MENU (mobile only) -->
+    <button class="hamburger-btn" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+    </button>
+
+    <!-- SIDEBAR OVERLAY (mobile) -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!--SIDEBAR-->
+    <aside class="sidebar" id="sidebar">
+        <div class="logo-container">
+            <img src="img/real.jpg" alt="ELYU Logo" class="real-img">
+        </div>
+
+        <nav>
+            <a href="#home">
+                <span class="nav-icon">🏠</span>
+                <span class="nav-label">Home</span>
+            </a>
+            <a href="#history">
+                <span class="nav-icon">📖</span>
+                <span class="nav-label">History</span>
+            </a>
+            <a href="#beaches">
+                <span class="nav-icon">🏖️</span>
+                <span class="nav-label">Top 5 Beaches</span>
+            </a>
+            <a href="#food">
+                <span class="nav-icon">🍜</span>
+                <span class="nav-label">Food</span>
+            </a>
+            <a href="#staycations">
+                <span class="nav-icon">🏨</span>
+                <span class="nav-label">Staycations</span>
+            </a>
+            <a href="#cafes">
+                <span class="nav-icon">☕</span>
+                <span class="nav-label">Cafes</span>
+            </a>
+            <a href="#map">
+                <span class="nav-icon">🗺️</span>
+                <span class="nav-label">Maps</span>
+            </a>
+        </nav>
+
+        <!-- Sidebar bottom controls -->
+        <div class="sidebar-controls">
+            <button class="dark-toggle-btn" id="darkToggle" aria-label="Toggle dark mode">
+                <span class="nav-icon" id="darkIcon">🌙</span>
+                <span class="btn-label" id="darkLabel">Dark Mode</span>
+            </button>
+            <button class="sidebar-toggle-btn" id="sidebarToggle" aria-label="Toggle sidebar">
+                <span class="nav-icon" id="toggleIcon">◀</span>
+                <span class="btn-label" id="toggleLabel">Collapse</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main id="main">
+
+        <!-- HERO SECTION -->
+        <section id="home">
+            <div class="hero">
+                <h1>Elyu</h1>
+                <p>"Where waves meet serenity and sunsets tell stories."</p>
+                <a href="#history" class="explore-btn">Discover History →</a>
+            </div>
+        </section>
+
+        <!-- HISTORY SECTION -->
+        <section id="history">
+            <h2 class="section-title">The History of La Union</h2>
+            <div class="story-hero">
+                <h2>⚓ A Province Born from Union</h2>
+                <p>Founded in 1850, La Union's name comes from its creation through the union of three provinces.</p>
+            </div>
+            <div class="story-grid">
+                <div class="story-card">
+                    <h3>🏛️ Spanish Era</h3>
+                    <p>La Union was officially established on March 2, 1850, by the Spanish colonial government. Its
+                        name literally translates to "the Union," symbolizing the merger of the southern towns of Ilocos
+                        Sur, northern towns of Pangasinan, and western towns of Benguet.</p>
+                    <span class="info-badge">1850</span>
+                </div>
+                <div class="story-card">
+                    <h3>🌊 Surf Culture</h3>
+                    <p>San Juan became the surfing capital in the 1980s, hosting international competitions yearly and
+                        drawing surfers from around the world to its legendary breaks.</p>
+                    <span class="info-badge">Since 1980s</span>
+                </div>
+                <div class="story-card">
+                    <h3>🎨 Heritage & Arts</h3>
+                    <p>Home to the famous "Basi" wine, inabel weaving, and the vibrant "Pindang" Festival — a rich
+                        cultural tapestry woven through centuries of tradition.</p>
+                    <span class="info-badge">Cultural Hub</span>
+                </div>
+                <div class="story-card">
+                    <h3>🗣️ Language</h3>
+                    <p>True to its rich historical melting pot of Ilocano, Pangasinense, and Cordilleran cultures, La
+                        Union was the first province in the Philippines to declare Ilocano a co-official language.</p>
+                    <span class="info-badge">Cultural Hub</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- TOP 5 BEACHES -->
+        <section id="beaches">
+            <h2 class="section-title">🏖️ Top 5 Beaches in La Union</h2>
+            <ul class="slides">
+                <li data-info="beaches" data-index="0">
+                    <img src="img/La Union 2024.jpg" alt="San Juan Beach">
+                    <div class="content">
+                        <h3>San Juan Beach</h3>
+                        <p>The Surfing Capital — perfect waves for beginners and pros.</p>
+                    </div>
+                    <button class="info-trigger" aria-label="More info">ℹ</button>
+                </li>
+                <li data-info="beaches" data-index="1">
+                    <img src="img/download (5).jpg" alt="Bauang Beach">
+                    <div class="content">
+                        <h3>Bauang Beach</h3>
+                        <p>Calm waters, great for swimming and beach picnics.</p>
+                    </div>
+                    <button class="info-trigger" aria-label="More info">ℹ</button>
+                </li>
+                <li data-info="beaches" data-index="2">
+                    <img src="img/Pebble Beach Elyu.jpg" alt="Darigayos Cove">
+                    <div class="content">
+                        <h3>Darigayos Cove</h3>
+                        <p>Hidden gem with rock formations and crystal clear water.</p>
+                    </div>
+                    <button class="info-trigger" aria-label="More info">ℹ</button>
+                </li>
+                <li data-info="beaches" data-index="3">
+                    <img src="img/download (2).jpg" alt="Pebble Beach">
+                    <div class="content">
+                        <h3>Pebble Beach</h3>
+                        <p>Unique pebble shoreline in Santo Domingo.</p>
+                    </div>
+                    <button class="info-trigger" aria-label="More info">ℹ</button>
+                </li>
+                <li data-info="beaches" data-index="4">
+                    <img src="img/luna.jpg" alt="Luna Beach">
+                    <div class="content">
+                        <h3>Luna Beach</h3>
+                        <p>Quiet and peaceful — perfect for morning walks.</p>
+                    </div>
+                    <button class="info-trigger" aria-label="More info">ℹ</button>
+                </li>
+            </ul>
+        </section>
+
+        <!-- FOOD SECTION -->
+        <section id="food">
+            <h2 class="section-title">🍜 Must-Try Food in La Union</h2>
+            <ul class="gallery-list">
+                <li class="gallery-card" data-info="food" data-index="0">
+                    <div class="img-holder" style="background-image: url('img/food.jpg');"></div>
+                    <h3>Baluarte</h3>
+                    <div class="desc">Grilled meat marinated in native spices</div>
+                </li>
+                <li class="gallery-card" data-info="food" data-index="1">
+                    <div class="img-holder" style="background-image: url('img/pindand f.jpg');"></div>
+                    <h3>Pindang</h3>
+                    <div class="desc">Salted and dried fish, local breakfast staple</div>
+                </li>
+                <li class="gallery-card" data-info="food" data-index="2">
+                    <div class="img-holder" style="background-image: url('img/base wine.jpg');"></div>
+                    <h3>Basi Wine</h3>
+                    <div class="desc">Traditional sugarcane wine</div>
+                </li>
+                <li class="gallery-card" data-info="food" data-index="3">
+                    <div class="img-holder" style="background-image: url('img/inasin.jpg');"></div>
+                    <h3>Inasin</h3>
+                    <div class="desc">Grilled fish with rock salt</div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- STAYCATIONS -->
+        <section id="staycations">
+            <h2 class="section-title">🏨 Best Staycations</h2>
+            <ul class="gallery-list">
+                <li class="gallery-card" data-info="stays" data-index="0">
+                    <div class="img-holder" style="background-image: url('img/circle.jpg');"></div>
+                    <h3>The Circle Hostel</h3>
+                    <div class="desc">Beachfront with surfing lessons</div>
+                </li>
+                <li class="gallery-card" data-info="stays" data-index="1">
+                    <div class="img-holder" style="background-image: url('img/aureo.jpg');"></div>
+                    <h3>Aureo Resort</h3>
+                    <div class="desc">Luxury beach resort & spa</div>
+                </li>
+                <li class="gallery-card" data-info="stays" data-index="2">
+                    <div class="img-holder" style="background-image: url('img/san juan.jpg');"></div>
+                    <h3>San Juan Surf Resort</h3>
+                    <div class="desc">Surf lessons & cozy rooms</div>
+                </li>
+                <li class="gallery-card" data-info="stays" data-index="3">
+                    <div class="img-holder" style="background-image: url('img/thunderbird.jpg');"></div>
+                    <h3>Thunderbird Resort</h3>
+                    <div class="desc">Casino, golf, and ocean views</div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- CAFES -->
+        <section id="cafes">
+            <h2 class="section-title">☕ Best Cafes in La Union</h2>
+            <ul class="gallery-list">
+                <li class="gallery-card" data-info="cafes" data-index="0">
+                    <div class="img-holder" style="background-image: url('img/El Union Coffee.jpg');"></div>
+                    <h3>El Union Coffee</h3>
+                    <div class="desc">Famous dirty horchata & vibes</div>
+                </li>
+                <li class="gallery-card" data-info="cafes" data-index="1">
+                    <div class="img-holder" style="background-image: url('img/yellow.jpg');"></div>
+                    <h3>Little Yellow House</h3>
+                    <div class="desc">Instagram-worthy desserts</div>
+                </li>
+                <li class="gallery-card" data-info="cafes" data-index="2">
+                    <div class="img-holder" style="background-image: url('img/great.jpg');"></div>
+                    <h3>Great Northwest</h3>
+                    <div class="desc">Best sunset view cafe</div>
+                </li>
+                <li class="gallery-card" data-info="cafes" data-index="3">
+                    <div class="img-holder" style="background-image: url('img/surf cafe.jpg');"></div>
+                    <h3>Surftown Cafe</h3>
+                    <div class="desc">Breakfast burritos & cold brew</div>
+                </li>
+            </ul>
+        </section>
+
+        <!-- MAP SECTION -->
+        <section id="map">
+            <h2 class="section-title">🗺️ La Union on the Map</h2>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d246046.20143296398!2d120.1682!3d16.6195!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3391c62e5bd83e51%3A0x9b7fcf5b7c98c9a6!2sLa%20Union!5e0!3m2!1sen!2sph!4v1680000000000!5m2!1sen!2sph"
+                    width="100%" height="450" style="border:0; border-radius: 24px;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade" title="La Union Map">
+                </iframe>
+            </div>
+        </section>
+
+        <!-- ===== FOOTER ===== -->
+        <footer>
+            <div class="footer-inner">
+                <div class="footer-logo">ELYU</div>
+                <p>Surf Capital of the Northern Philippines 🌊</p>
+                <p>Experience the waves, culture, and sunsets of La Union</p>
+                <div class="footer-divider"></div>
+                <div class="footer-socials">
+                    <a href="about.html" rel="noopener">👥 About Us</a>
+                    <a href="contact.html" rel="noopener">📞 Contact Us</a>
+                    <a href="terms.html" rel="noopener">📋 Terms & Conditions</a>
+                    <a href="faqs.html" rel="noopener">❓ FAQs</a>
+                </div>
+                <p class="footer-copy">© 2026 Elyu Tourism</p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- INFO MODAL -->
+    <div class="modal-overlay" id="infoModal" role="dialog" aria-modal="true" aria-label="Info panel">
+        <div class="modal-panel" id="modalPanel">
+            <button class="modal-close-btn" id="modalClose" aria-label="Close">✕</button>
+
+            <!-- Image Carousel (beaches) -->
+            <div class="modal-carousel" id="modalCarousel">
+                <div class="carousel-track" id="carouselTrack"></div>
+                <button class="carousel-arrow carousel-prev" id="carouselPrev"
+                    aria-label="Previous image">&#10094;</button>
+                <button class="carousel-arrow carousel-next" id="carouselNext" aria-label="Next image">&#10095;</button>
+                <div class="carousel-indicators" id="carouselIndicators"></div>
+            </div>
+
+            <!-- Fallback banner (non-beach) -->
+            <div class="modal-banner" id="modalBanner"></div>
+
+            <div class="modal-body">
+                <div class="modal-category" id="modalCategory"></div>
+                <div class="modal-title" id="modalTitle"></div>
+                <div class="modal-location" id="modalLocation"></div>
+                <div class="modal-desc" id="modalDesc"></div>
+
+                <!-- Restaurants section (food) -->
+                <div class="modal-restaurants" id="modalRestaurants"></div>
+
+                <div class="modal-facts" id="modalFacts"></div>
+                <div class="modal-rating" id="modalRating"></div>
+
+                <!-- Action buttons -->
+                <div class="modal-actions" id="modalActions"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/LAUNION.js"></script>
+</body>
+
+</html>
